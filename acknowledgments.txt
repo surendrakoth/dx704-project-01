@@ -1,0 +1,4 @@
+These are the additional resources I have used
+I used the example below, training notebooks, and some of the methods in this project.
+https://github.com/bu-cds-omds/dx704-examples/tree/main/week01 
+I used Yahoo Finance to find tickers that start with my last name.
